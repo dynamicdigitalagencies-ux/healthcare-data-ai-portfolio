@@ -1,0 +1,101 @@
+claim_id,service_date,submission_date,service_category,billed_amount,claim_status,payer_group
+CLM-3001,2026-10-10,2026-10-11,Pathology Lab,30719.83,Denied,Private Insurer
+CLM-3002,2026-10-02,2026-10-12,Pathology Lab,20561.54,Approved,Corporate TPA
+CLM-3003,2026-09-23,2026-09-30,Daycare Procedure,6056.97,Pending Review,Corporate TPA
+CLM-3004,2026-09-15,2026-09-22,Outpatient Consultation,44318.72,Submitted,Government Scheme
+CLM-3005,2026-09-20,2026-09-24,Pathology Lab,34809.91,Pending Review,Self-Pay
+CLM-3006,2026-09-08,2026-09-09,Daycare Procedure,22985.48,Approved,Government Scheme
+CLM-3007,2026-09-25,2026-10-04,Pathology Lab,32020.8,Submitted,Private Insurer
+CLM-3008,2026-09-03,2026-09-10,Outpatient Consultation,2020.88,Pending Review,Private Insurer
+CLM-3009,2026-10-07,2026-10-14,Daycare Procedure,32276.05,Pending Review,Corporate TPA
+CLM-3010,2026-09-26,2026-09-27,Diagnostic Imaging,43519.55,Denied,Self-Pay
+CLM-3011,2026-09-06,2026-09-13,Diagnostic Imaging,38188.41,Denied,Private Insurer
+CLM-3012,2026-10-04,2026-10-06,Pathology Lab,18534.58,Pending Review,Government Scheme
+CLM-3013,2026-09-22,2026-09-25,Outpatient Consultation,4545.42,Approved,Self-Pay
+CLM-3014,2026-09-23,2026-09-26,Diagnostic Imaging,11548.58,Pending Review,Government Scheme
+CLM-3014,2026-09-12,2026-09-22,Outpatient Consultation,7895.7,Approved,Private Insurer
+CLM-3016,2026-09-30,2026-10-10,Daycare Procedure,34482.62,Pending Review,Self-Pay
+CLM-3017,2026-09-10,2026-09-18,Daycare Procedure,4190.94,Pending Review,Self-Pay
+CLM-3018,2026-10-08,2026-10-09,Outpatient Consultation,16615.07,Pending Review,Private Insurer
+CLM-3019,2026-09-29,2026-09-30,Pathology Lab,3691.78,Submitted,Corporate TPA
+CLM-3020,2026-10-10,2026-10-20,Daycare Procedure,23409.57,Submitted,Private Insurer
+CLM-3021,2026-10-07,2026-10-11,Daycare Procedure,15282.87,Approved,Corporate TPA
+CLM-3022,2026-09-29,2026-10-01,Pathology Lab,36720.35,Submitted,Government Scheme
+CLM-3023,2026-09-03,2026-09-07,Daycare Procedure,32193.83,Approved,Self-Pay
+CLM-3024,2026-09-24,2026-09-29,Pathology Lab,18168.85,Submitted,Self-Pay
+CLM-3025,2026-09-05,2026-09-11,Daycare Procedure,5339.36,Pending Review,Self-Pay
+CLM-3026,2026-10-13,2026-10-23,Pathology Lab,39449.65,Submitted,Government Scheme
+CLM-3027,2026-09-23,2026-09-28,Daycare Procedure,43585.11,Approved,Corporate TPA
+CLM-3028,2026-09-20,2026-09-29,Pathology Lab,17698.55,Approved,Corporate TPA
+CLM-3029,2026-10-12,2026-10-19,Outpatient Consultation,23471.8,Pending Review,Self-Pay
+CLM-3030,2026-09-12,2026-09-16,Daycare Procedure,16167.88,Approved,Government Scheme
+CLM-3031,2026-09-09,2026-09-12,Outpatient Consultation,4579.83,Submitted,Self-Pay
+CLM-3032,2026-10-10,2026-10-13,Diagnostic Imaging,-2500.0,Approved,Government Scheme
+CLM-3033,2026-10-15,2026-10-25,Diagnostic Imaging,36636.11,Denied,Corporate TPA
+CLM-3034,2026-09-27,2026-10-03,Diagnostic Imaging,30824.7,Denied,Self-Pay
+CLM-3035,2026-09-29,2026-10-03,Pathology Lab,24589.69,Denied,Government Scheme
+CLM-3036,2026-09-24,2026-10-04,Daycare Procedure,44318.46,Pending Review,Private Insurer
+CLM-3037,2026-10-03,2026-10-12,Diagnostic Imaging,19537.34,Approved,Government Scheme
+CLM-3038,2026-09-17,2026-09-18,Pathology Lab,29283.64,Submitted,Corporate TPA
+CLM-3039,2026-09-19,2026-09-21,Pathology Lab,34624.52,Denied,Government Scheme
+CLM-3040,2026-09-28,2026-09-30,Diagnostic Imaging,42652.9,Denied,Self-Pay
+CLM-3041,2026-09-02,2026-09-09,Pathology Lab,3532.65,Approved,Private Insurer
+CLM-3042,2026-09-06,2026-09-12,Pathology Lab,11034.8,Submitted,Self-Pay
+CLM-3043,2026-09-10,2026-09-13,Daycare Procedure,2877.68,Approved,Private Insurer
+CLM-3044,2026-09-29,2026-10-09,Outpatient Consultation,1430.0,Submitted,Self-Pay
+CLM-3045,2026-09-14,2026-09-17,Daycare Procedure,25237.63,Submitted,Self-Pay
+CLM-3046,2026-09-16,2026-09-21,Diagnostic Imaging,6536.96,Denied,Private Insurer
+CLM-3047,2026-09-05,2026-09-07,Daycare Procedure,37846.92,Submitted,Government Scheme
+CLM-3048,2026-10-16,2026-10-19,Outpatient Consultation,13957.71,Pending Review,Government Scheme
+CLM-3049,2026-10-07,2026-10-14,Outpatient Consultation,9404.35,Pending Review,Corporate TPA
+CLM-3050,2026-10-04,2026-10-13,Outpatient Consultation,23420.95,Denied,Private Insurer
+CLM-3051,2026-09-03,2026-09-10,Pathology Lab,44169.53,Submitted,Self-Pay
+CLM-3052,2026-09-05,2026-09-11,Outpatient Consultation,11761.32,Pending Review,Government Scheme
+CLM-3053,2026-09-03,2026-09-09,Diagnostic Imaging,25115.4,Denied,Private Insurer
+CLM-3054,2026-10-11,2026-10-08,Outpatient Consultation,36743.6,Denied,Corporate TPA
+CLM-3055,2026-09-19,2026-09-23,Diagnostic Imaging,3118.71,Submitted,Self-Pay
+CLM-3056,2026-09-20,2026-09-29,Daycare Procedure,18642.21,Pending Review,Corporate TPA
+CLM-3057,2026-10-12,2026-10-16,Outpatient Consultation,13731.66,Pending Review,Self-Pay
+CLM-3058,2026-09-08,2026-09-14,Daycare Procedure,20338.47,Denied,Private Insurer
+CLM-3059,2026-09-22,2026-09-25,Daycare Procedure,22933.7,Pending Review,Self-Pay
+CLM-3060,2026-09-06,2026-09-13,Diagnostic Imaging,4657.0,Pending Review,Self-Pay
+CLM-3061,2026-09-07,2026-09-09,Pathology Lab,15562.89,Pending Review,Private Insurer
+CLM-3062,2026-10-09,2026-10-16,Daycare Procedure,8499.04,Pending Review,Private Insurer
+CLM-3063,2026-09-03,2026-09-09,Daycare Procedure,28130.49,Pending Review,Corporate TPA
+CLM-3064,2026-09-05,2026-09-12,Diagnostic Imaging,17113.03,Submitted,Government Scheme
+CLM-3065,2026-10-09,2026-10-17,Outpatient Consultation,2724.19,Approved,Self-Pay
+CLM-3066,2026-09-24,2026-10-01,Outpatient Consultation,42786.66,Approved,Private Insurer
+CLM-3067,2026-09-24,2026-09-30,Outpatient Consultation,20644.54,Approved,Self-Pay
+CLM-3068,2026-09-26,2026-10-02,Diagnostic Imaging,29650.76,Submitted,Corporate TPA
+CLM-3069,2026-09-12,2026-09-20,Outpatient Consultation,23877.24,Pending Review,Self-Pay
+CLM-3070,2026-10-16,2026-10-24,Pathology Lab,10598.18,Denied,Government Scheme
+CLM-3071,2026-09-08,2026-09-11,Daycare Procedure,38553.79,Approved,Private Insurer
+CLM-3072,2026-09-06,2026-09-12,Outpatient Consultation,30451.38,Pending Review,Self-Pay
+CLM-3073,2026-09-11,2026-09-14,Diagnostic Imaging,35963.9,Submitted,Government Scheme
+CLM-3074,2026-09-09,2026-09-13,Outpatient Consultation,35818.34,Pending Review,Self-Pay
+CLM-3075,2026-09-30,2026-10-09,Outpatient Consultation,6883.98,Submitted,Self-Pay
+CLM-3076,2026-09-26,2026-10-04,Daycare Procedure,24225.47,Submitted,Government Scheme
+CLM-3077,2026-09-21,2026-09-23,Pathology Lab,20908.88,Approved,Government Scheme
+CLM-3078,2026-09-09,2026-09-16,,23225.43,Submitted,Government Scheme
+CLM-3079,2026-09-20,2026-09-23,Diagnostic Imaging,8294.15,Pending Review,Self-Pay
+CLM-3080,2026-09-06,2026-09-11,Pathology Lab,9798.02,Approved,Self-Pay
+CLM-3081,2026-10-10,2026-10-19,Diagnostic Imaging,5292.16,Approved,Government Scheme
+CLM-3082,2026-10-13,2026-10-23,Pathology Lab,32763.72,Submitted,Corporate TPA
+CLM-3083,2026-09-06,2026-09-07,Pathology Lab,42746.35,Approved,Private Insurer
+CLM-3084,2026-10-10,2026-10-11,Pathology Lab,23014.07,Pending Review,Private Insurer
+CLM-3085,2026-09-16,2026-09-23,Outpatient Consultation,14227.6,Submitted,Government Scheme
+CLM-3086,2026-09-29,2026-10-06,Diagnostic Imaging,22410.2,Pending Review,Government Scheme
+CLM-3087,2026-09-21,2026-09-27,Pathology Lab,33357.95,Denied,Government Scheme
+CLM-3088,2026-09-24,2026-10-03,Pathology Lab,25800.32,Approved,Private Insurer
+CLM-3089,2026-09-08,2026-09-13,Diagnostic Imaging,20892.31,Submitted,Corporate TPA
+CLM-3090,2026-09-19,2026-09-26,Daycare Procedure,39050.38,Approved,Government Scheme
+CLM-3091,2026-09-21,2026-10-01,Diagnostic Imaging,32785.43,Approved,Private Insurer
+CLM-3092,2026-10-03,2026-10-11,Pathology Lab,23045.68,Denied,Corporate TPA
+CLM-3093,2026-09-06,2026-09-13,Diagnostic Imaging,23338.47,Approved,Self-Pay
+CLM-3094,2026-09-04,2026-09-05,Daycare Procedure,13523.41,Pending Review,Corporate TPA
+CLM-3095,2026-09-07,2026-09-14,Pathology Lab,7066.35,Pending Review,Private Insurer
+CLM-3096,2026-09-24,2026-09-25,Diagnostic Imaging,18745.48,Pending Review,Self-Pay
+CLM-3097,2026-09-05,2026-09-12,Pathology Lab,23286.39,Submitted,Government Scheme
+CLM-3098,2026-09-07,2026-09-14,Pathology Lab,17546.09,Pending Review,Government Scheme
+CLM-3099,2026-09-13,2026-09-23,Outpatient Consultation,23499.57,Submitted,Corporate TPA
+CLM-3100,2026-09-09,2026-09-15,Daycare Procedure,36413.7,Approved,Government Scheme

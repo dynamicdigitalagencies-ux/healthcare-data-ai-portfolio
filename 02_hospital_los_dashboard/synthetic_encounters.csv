@@ -1,0 +1,121 @@
+encounter_id,admission_month,service_line,admission_type,discharge_disposition_group,length_of_stay_days
+ENC-2001,2026-10,Orthopedics,Emergency,Rehab Transfer,8
+ENC-2002,2026-09,Orthopedics,Urgent,Home Health Support,2
+ENC-2003,2026-10,General Surgery,Elective,Rehab Transfer,8
+ENC-2004,2026-08,General Medicine,Urgent,Rehab Transfer,6
+ENC-2005,2026-08,Orthopedics,Urgent,Home,4
+ENC-2006,2026-08,Orthopedics,Urgent,Home,5
+ENC-2007,2026-08,General Medicine,Elective,Home Health Support,3
+ENC-2008,2026-09,Orthopedics,Elective,Rehab Transfer,5
+ENC-2009,2026-10,General Surgery,Emergency,Rehab Transfer,9
+ENC-2010,2026-10,Orthopedics,Elective,Home,5
+ENC-2011,2026-08,Orthopedics,Urgent,Home,6
+ENC-2012,2026-10,General Medicine,Emergency,Home Health Support,4
+ENC-2013,2026-09,Cardiology,Elective,Home,3
+ENC-2014,2026-09,Cardiology,Urgent,Rehab Transfer,6
+ENC-2015,2026-09,General Surgery,Emergency,Rehab Transfer,10
+ENC-2016,2026-08,Cardiology,Emergency,Home,6
+ENC-2017,2026-08,General Medicine,Urgent,Home Health Support,1
+ENC-2018,2026-09,General Surgery,Urgent,Rehab Transfer,6
+ENC-2019,2026-08,Cardiology,Emergency,Rehab Transfer,5
+ENC-2020,2026-09,General Surgery,Elective,Home Health Support,6
+ENC-2021,2026-10,Cardiology,Urgent,Home,5
+ENC-2022,2026-09,General Surgery,Elective,Rehab Transfer,6
+ENC-2023,2026-09,General Medicine,Elective,Home,3
+ENC-2024,2026-09,General Medicine,Urgent,Rehab Transfer,7
+ENC-2025,2026-09,General Surgery,Emergency,Home,5
+ENC-2026,2026-09,General Surgery,Emergency,Home,6
+ENC-2027,2026-08,Orthopedics,Elective,Home Health Support,5
+ENC-2028,2026-09,Orthopedics,Urgent,Home,3
+ENC-2029,2026-08,General Medicine,Urgent,Home Health Support,7
+ENC-2030,2026-08,General Surgery,Emergency,Rehab Transfer,11
+ENC-2031,2026-09,General Surgery,Urgent,Home Health Support,4
+ENC-2032,2026-10,General Surgery,Emergency,Home Health Support,6
+ENC-2033,2026-08,Orthopedics,Elective,Home,6
+ENC-2034,2026-09,General Medicine,Elective,Home Health Support,3
+ENC-2035,2026-10,Cardiology,Emergency,Home Health Support,5
+ENC-2036,2026-10,General Surgery,Emergency,Home Health Support,4
+ENC-2037,2026-09,General Surgery,Elective,Home Health Support,3
+ENC-2038,2026-08,Cardiology,Emergency,Rehab Transfer,7
+ENC-2039,2026-10,General Surgery,Emergency,Home Health Support,9
+ENC-2040,2026-10,General Surgery,Elective,Rehab Transfer,8
+ENC-2041,2026-09,Orthopedics,Elective,Home,7
+ENC-2042,2026-10,General Medicine,Elective,Home,6
+ENC-2043,2026-08,General Surgery,Emergency,Rehab Transfer,10
+ENC-2044,2026-09,General Medicine,Elective,Home Health Support,6
+ENC-2045,2026-10,General Surgery,Urgent,Home,7
+ENC-2046,2026-10,General Surgery,Elective,Rehab Transfer,5
+ENC-2047,2026-10,General Surgery,Urgent,Home,4
+ENC-2048,2026-08,Cardiology,Emergency,Rehab Transfer,7
+ENC-2049,2026-08,General Surgery,Emergency,Rehab Transfer,9
+ENC-2050,2026-09,Cardiology,Emergency,Home,5
+ENC-2051,2026-10,General Medicine,Elective,Home Health Support,3
+ENC-2052,2026-08,General Surgery,Urgent,Rehab Transfer,8
+ENC-2053,2026-10,Orthopedics,Emergency,Home,5
+ENC-2054,2026-08,Orthopedics,Elective,Rehab Transfer,6
+ENC-2055,2026-08,Orthopedics,Elective,Rehab Transfer,6
+ENC-2056,2026-10,General Surgery,Elective,Rehab Transfer,8
+ENC-2057,2026-09,Orthopedics,Emergency,Home Health Support,10
+ENC-2058,2026-09,General Surgery,Urgent,Home Health Support,4
+ENC-2059,2026-09,Cardiology,Emergency,Home Health Support,6
+ENC-2060,2026-10,Cardiology,Urgent,Home Health Support,3
+ENC-2061,2026-10,Cardiology,Emergency,Rehab Transfer,7
+ENC-2062,2026-09,General Medicine,Urgent,Rehab Transfer,6
+ENC-2063,2026-08,Cardiology,Emergency,Rehab Transfer,8
+ENC-2064,2026-10,Cardiology,Urgent,Rehab Transfer,5
+ENC-2065,2026-09,Orthopedics,Urgent,Home,6
+ENC-2066,2026-09,General Surgery,Emergency,Rehab Transfer,8
+ENC-2067,2026-08,Orthopedics,Emergency,Home Health Support,5
+ENC-2068,2026-10,Orthopedics,Urgent,Home Health Support,5
+ENC-2069,2026-09,Cardiology,Emergency,Home Health Support,8
+ENC-2070,2026-08,Cardiology,Emergency,Home Health Support,4
+ENC-2071,2026-10,Orthopedics,Emergency,Rehab Transfer,7
+ENC-2072,2026-08,Cardiology,Emergency,Home Health Support,1
+ENC-2073,2026-10,Cardiology,Urgent,Home,2
+ENC-2074,2026-10,Cardiology,Urgent,Home Health Support,4
+ENC-2075,2026-10,Cardiology,Emergency,Rehab Transfer,8
+ENC-2076,2026-10,Cardiology,Urgent,Home,4
+ENC-2077,2026-09,General Medicine,Urgent,Home Health Support,5
+ENC-2078,2026-08,General Medicine,Emergency,Home,4
+ENC-2079,2026-08,Cardiology,Elective,Home,6
+ENC-2080,2026-10,General Surgery,Elective,Home Health Support,7
+ENC-2081,2026-10,General Surgery,Urgent,Rehab Transfer,7
+ENC-2082,2026-09,General Medicine,Elective,Rehab Transfer,3
+ENC-2083,2026-08,Cardiology,Emergency,Rehab Transfer,6
+ENC-2084,2026-09,Cardiology,Emergency,Rehab Transfer,9
+ENC-2085,2026-09,Cardiology,Emergency,Home Health Support,5
+ENC-2086,2026-10,General Medicine,Urgent,Home,7
+ENC-2087,2026-10,General Medicine,Emergency,Home Health Support,5
+ENC-2088,2026-08,Orthopedics,Emergency,Rehab Transfer,9
+ENC-2089,2026-10,Orthopedics,Emergency,Home Health Support,6
+ENC-2090,2026-08,General Medicine,Elective,Home,1
+ENC-2091,2026-08,Cardiology,Emergency,Home,5
+ENC-2092,2026-09,Cardiology,Emergency,Rehab Transfer,7
+ENC-2093,2026-10,General Medicine,Emergency,Home Health Support,7
+ENC-2094,2026-09,General Medicine,Urgent,Home,4
+ENC-2095,2026-08,General Surgery,Elective,Rehab Transfer,6
+ENC-2096,2026-10,General Medicine,Urgent,Rehab Transfer,5
+ENC-2097,2026-09,Cardiology,Elective,Rehab Transfer,6
+ENC-2098,2026-08,General Surgery,Elective,Rehab Transfer,7
+ENC-2099,2026-10,General Surgery,Urgent,Home Health Support,6
+ENC-2100,2026-09,Orthopedics,Emergency,Home,6
+ENC-2101,2026-10,Cardiology,Elective,Rehab Transfer,4
+ENC-2102,2026-08,General Surgery,Emergency,Rehab Transfer,8
+ENC-2103,2026-09,Orthopedics,Elective,Home Health Support,5
+ENC-2104,2026-08,General Surgery,Elective,Rehab Transfer,6
+ENC-2105,2026-08,Cardiology,Elective,Home Health Support,3
+ENC-2106,2026-08,General Surgery,Emergency,Home,5
+ENC-2107,2026-08,General Medicine,Elective,Home,3
+ENC-2108,2026-10,General Medicine,Urgent,Rehab Transfer,4
+ENC-2109,2026-09,Cardiology,Urgent,Home,1
+ENC-2110,2026-09,General Medicine,Elective,Rehab Transfer,7
+ENC-2111,2026-09,Cardiology,Emergency,Rehab Transfer,7
+ENC-2112,2026-10,Orthopedics,Emergency,Home Health Support,6
+ENC-2113,2026-10,Cardiology,Emergency,Home Health Support,3
+ENC-2114,2026-10,General Medicine,Urgent,Rehab Transfer,5
+ENC-2115,2026-09,Cardiology,Emergency,Home,5
+ENC-2116,2026-08,Cardiology,Emergency,Home,8
+ENC-2117,2026-08,General Surgery,Emergency,Home,6
+ENC-2118,2026-09,Orthopedics,Elective,Home Health Support,1
+ENC-2119,2026-10,Cardiology,Emergency,Home Health Support,5
+ENC-2120,2026-08,General Medicine,Emergency,Home,6
